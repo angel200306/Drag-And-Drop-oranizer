@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Drag-And-Drop-oranizer/static/css/main.18c5a957.css",
+    "main.js": "/Drag-And-Drop-oranizer/static/js/main.b7640bb3.js",
+    "index.html": "/Drag-And-Drop-oranizer/index.html",
+    "main.18c5a957.css.map": "/Drag-And-Drop-oranizer/static/css/main.18c5a957.css.map",
+    "main.b7640bb3.js.map": "/Drag-And-Drop-oranizer/static/js/main.b7640bb3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.18c5a957.css",
+    "static/js/main.b7640bb3.js"
+  ]
+}
